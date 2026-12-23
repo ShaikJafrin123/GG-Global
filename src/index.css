@@ -1,0 +1,151 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --navy: #0a1a33;
+  --navy-2: #0c2340;
+  --ink: #101828;
+  --body: #475467;
+  --muted: #667085;
+  --canvas: #f7f8fa;
+  --line: #e4e7ec;
+  --accent: #2563eb;
+}
+
+html {
+  scroll-behavior: auto;
+}
+
+body {
+  margin: 0;
+  background: var(--canvas);
+  color: var(--ink);
+  font-family: 'Plus Jakarta Sans', system-ui, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  overflow-x: hidden;
+}
+
+::-webkit-scrollbar {
+  width: 10px;
+}
+
+::-webkit-scrollbar-track {
+  background: rgb(238, 240, 244);
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgb(195, 202, 214);
+  border-radius: 8px;
+  border: 2px solid rgb(238, 240, 244);
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: rgb(152, 162, 179);
+}
+
+.gg-section-pad {
+  padding-top: 5.5rem;
+  padding-bottom: 5.5rem;
+}
+
+@media (min-width: 768px) {
+  .gg-section-pad {
+    padding-top: 7rem;
+    padding-bottom: 7rem;
+  }
+}
+
+.gg-grain {
+  position: fixed;
+  inset: 0;
+  z-index: 1;
+  pointer-events: none;
+  opacity: 0.035;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='2'/%3E%3C/filter%3E%3Crect width='160' height='160' filter='url(%23n)' opacity='0.6'/%3E%3C/svg%3E");
+}
+
+.gg-line-mask {
+  overflow: hidden;
+  display: block;
+}
+
+@keyframes gg-marquee {
+  0% {
+    transform: translateX(0);
+  }
+  100% {
+    transform: translateX(-50%);
+  }
+}
+
+.gg-marquee-track {
+  display: flex;
+  width: max-content;
+  animation: 46s linear 0s infinite normal none running gg-marquee;
+}
+
+.gg-marquee-track:hover {
+  animation-play-state: paused;
+}
+
+.gg-img-card {
+  overflow: hidden;
+  border-radius: 18px;
+  background: #ffffff;
+}
+
+.gg-img-card img {
+  transition: transform 0.6s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.gg-img-card:hover img {
+  transform: scale(1.045);
+}
+
+.gg-hairline-frame {
+  position: relative;
+}
+
+.gg-hairline-frame::before,
+.gg-hairline-frame::after {
+  content: '';
+  position: absolute;
+  width: 22px;
+  height: 22px;
+  border-color: rgba(37, 99, 235, 0.75);
+  border-style: solid;
+  z-index: 2;
+  pointer-events: none;
+}
+
+.gg-hairline-frame::before {
+  top: -1px;
+  left: -1px;
+  border-width: 1.5px 0 0 1.5px;
+}
+
+.gg-hairline-frame::after {
+  bottom: -1px;
+  right: -1px;
+  border-width: 0 1.5px 1.5px 0;
+}
+
+.gg-no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+.gg-no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .gg-marquee-track {
+    animation: none;
+  }
+  .gg-img-card img {
+    transition: none;
+  }
+}
