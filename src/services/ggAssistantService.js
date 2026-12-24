@@ -19,7 +19,7 @@ export const QUICK_TOPICS = [
   'Workforce Solutions',
   'Domain Operations',
   'Marketing Solutions',
-  'Financial Solutions',
+  'Investment Solutions',
   'How We Work',
   'Contact Us',
 ];
@@ -98,19 +98,27 @@ const KNOWLEDGE_BASE = [
   {
     priority: 3,
     keywords: [
-      'financial solutions',
-      'financial',
-      'finance solution',
-      'accounting',
-      'ledger',
-      'cfo',
-      'close support',
-      'bookkeeping',
+      'investment solutions',
+      'investment',
+      'mutual funds',
+      'pms',
+      'gift city',
+      'bonds',
+      'ncds',
+      'nps',
+      'invoice discounting',
+      'corporate fds',
+      'las',
+      'p2p lending',
+      'qrops',
+      'iepf',
+      'estate planning',
+      'insurance',
     ],
     reply:
-      'GG Global offers Financial Solutions with specialized financial talent and governed operational support tailored for modern finance teams. Visit the Financial Solutions page or email ' +
+      'GG Global offers Investment Solutions spanning Investment (Mutual Funds, PMS, GIFT City, Bonds & NCDs, NPS, Invoice Discounting, Corporate FDs, LAS, P2P Lending), Services (QROPS, IEPF Claims, Tax & Estate Planning), and Insurance. Visit the Investment Solutions page or email ' +
       CONTACT_EMAIL +
-      ' to learn how we can support your finance function.',
+      ' to learn more.',
   },
   {
     priority: 2,
@@ -129,7 +137,7 @@ const KNOWLEDGE_BASE = [
       'understand',
     ],
     reply:
-      'Our 5-step methodology is structured for smooth execution:\n1. Understand — Process & talent discovery\n2. Build — Curation & squad architecture\n3. Deploy — Seamless parallel onboarding\n4. Manage — Governance, KPIs & quality QA\n5. Scale — Continuous process optimization\n\nVisit the How We Work page for full details.',
+      'Our 5-step methodology is structured for smooth execution:\n1. Understand — Process & talent discovery\n2. Build — Curation & squad architecture\n3. Deploy — Seamless parallel onboarding\n4. Manage — Governance, KPIs & quality QA\n5. Scale — Continuous process optimization\n\nVisit the How We Work section on the Workforce Solutions page for full details.',
   },
   {
     priority: 2,
@@ -150,7 +158,7 @@ const KNOWLEDGE_BASE = [
       'about',
     ],
     reply:
-      'GG Global is an international workforce and domain operations partner. We provide embedded specialist talent (Workforce Solutions) and managed business functions governed by contractual SLAs (Domain Operations), along with Marketing Solutions and Financial Solutions.\n\nEmail ' +
+      'GG Global is an international workforce and domain operations partner. We provide embedded specialist talent (Workforce Solutions) and managed business functions governed by contractual SLAs (Domain Operations), along with Marketing Solutions and Investment Solutions.\n\nEmail ' +
       CONTACT_EMAIL +
       ' to start a conversation.',
   },
@@ -158,7 +166,7 @@ const KNOWLEDGE_BASE = [
     priority: 1,
     keywords: ['hello', 'hi', 'hey', 'good morning', 'good afternoon', 'good evening'],
     reply:
-      "Hello! I'm here to help you explore GG Global's Workforce Solutions, Domain Operations, Marketing Solutions, Financial Solutions, methodology, and contact details. What would you like to know?",
+      "Hello! I'm here to help you explore GG Global's Workforce Solutions, Domain Operations, Marketing Solutions, Investment Solutions, methodology, and contact details. What would you like to know?",
   },
   {
     priority: 1,
@@ -201,7 +209,7 @@ function getLocalResponse(input) {
     return bestMatch.reply;
   }
 
-  return `I can help with questions about GG Global, Workforce Solutions, Domain Operations, Marketing Solutions, Financial Solutions, How We Work, and general business inquiries. For specific inquiries, please contact our team directly at ${CONTACT_EMAIL}.`;
+  return `I can help with questions about GG Global, Workforce Solutions, Domain Operations, Marketing Solutions, Investment Solutions, How We Work, and general business inquiries. For specific inquiries, please contact our team directly at ${CONTACT_EMAIL}.`;
 }
 
 export async function getAssistantResponse(message, history = []) {

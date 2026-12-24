@@ -14,9 +14,12 @@ const ICONS = {
   trending: TrendingUpIcon,
 };
 
-export default function MethodologySection() {
+export default function MethodologySection({ id = 'methodology' }) {
   return (
-    <section id="methodology" className="bg-canvas gg-section-pad">
+    <section
+      id={id}
+      className="bg-canvas gg-section-pad scroll-mt-[136px] xl:scroll-mt-[96px]"
+    >
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
         <Reveal className="mx-auto max-w-2xl text-center">
           <p className="font-mono text-[11px] font-semibold uppercase tracking-[0.22em] text-accent">

@@ -1,9 +1,13 @@
 import { motion } from 'framer-motion';
 import { EASE_EXPO, LineReveal } from './MotionPrimitives';
 
-export default function PageHero({ eyebrow, title, subtitle }) {
+export default function PageHero({ eyebrow, title, subtitle, compactBottom = false }) {
   return (
-    <section className="relative overflow-hidden border-b border-hairline bg-white pt-32 pb-16 md:pt-40 md:pb-24">
+    <section
+      className={`relative overflow-hidden border-b border-hairline bg-white pt-32 md:pt-40 ${
+        compactBottom ? 'pb-6 md:pb-8' : 'pb-16 md:pb-24'
+      }`}
+    >
       <div
         aria-hidden="true"
         className="pointer-events-none absolute inset-0 opacity-[0.45]"

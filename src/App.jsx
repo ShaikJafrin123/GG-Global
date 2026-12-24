@@ -8,8 +8,7 @@ import AboutPage from './pages/AboutPage';
 import WorkforceSolutionsPage from './pages/WorkforceSolutionsPage';
 import DomainOperationsPage from './pages/DomainOperationsPage';
 import MarketingSolutionsPage from './pages/MarketingSolutionsPage';
-import FinancialSolutionsPage from './pages/FinancialSolutionsPage';
-import HowWeWorkPage from './pages/HowWeWorkPage';
+import InvestmentSolutionsPage from './pages/InvestmentSolutionsPage';
 import InsightsPage from './pages/InsightsPage';
 import ContactPage from './pages/ContactPage';
 
@@ -36,10 +35,19 @@ export default function App() {
                 element={<MarketingSolutionsPage />}
               />
               <Route
-                path="/financial-solutions"
-                element={<FinancialSolutionsPage />}
+                path="/investment-solutions"
+                element={<InvestmentSolutionsPage />}
               />
-              <Route path="/how-we-work" element={<HowWeWorkPage />} />
+              <Route
+                path="/financial-solutions"
+                element={<Navigate to="/investment-solutions" replace />}
+              />
+              <Route
+                path="/how-we-work"
+                element={
+                  <Navigate to="/workforce-solutions#how-we-work" replace />
+                }
+              />
               <Route path="/insights" element={<InsightsPage />} />
               <Route path="/contact" element={<ContactPage />} />
               <Route path="*" element={<Navigate to="/" replace />} />

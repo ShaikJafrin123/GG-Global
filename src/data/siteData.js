@@ -35,8 +35,7 @@ export const NAV_ITEMS = [
   { label: 'Workforce Solutions', to: '/workforce-solutions' },
   { label: 'Domain Operations', to: '/domain-operations' },
   { label: 'Marketing Solutions', to: '/marketing-solutions' },
-  { label: 'Financial Solutions', to: '/financial-solutions' },
-  { label: 'How We Work', to: '/how-we-work' },
+  { label: 'Investment Solutions', to: '/investment-solutions' },
   { label: 'Contact Us', to: '/contact' },
 ];
 

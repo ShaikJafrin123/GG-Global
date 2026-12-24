@@ -6,7 +6,7 @@ import { useLetsTalk } from './LetsTalkModal';
 const NAV_LINKS = [
   { label: 'Home', to: '/' },
   { label: 'About Us', to: '/about' },
-  { label: 'How We Work', to: '/how-we-work' },
+  { label: 'Investment Solutions', to: '/investment-solutions' },
   { label: 'Insights', to: '/insights' },
   { label: 'Contact Us', to: '/contact' },
 ];
