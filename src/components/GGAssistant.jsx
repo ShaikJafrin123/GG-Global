@@ -107,7 +107,7 @@ export default function GGAssistant() {
   };
 
   return (
-    <div className="fixed bottom-4 right-4 z-[1200] flex flex-col items-end sm:bottom-6 sm:right-6">
+    <div className="fixed bottom-16 right-4 z-[1200] flex flex-col items-end sm:right-6">
       <AnimatePresence>
         {open && (
           <motion.section
@@ -117,7 +117,7 @@ export default function GGAssistant() {
             animate={{ opacity: 1, y: 0, scale: 1 }}
             exit={{ opacity: 0, y: 14, scale: 0.97 }}
             transition={{ duration: 0.28, ease: EASE_EXPO }}
-            className="mb-3 flex h-[min(500px,calc(100vh-14.5rem))] w-[calc(100vw-2rem)] flex-col overflow-hidden rounded-3xl border border-white/15 bg-white shadow-lift sm:w-[390px] xl:h-[min(520px,calc(100vh-12rem))]"
+            className="mb-3 flex h-[min(480px,calc(100vh-17rem))] w-[calc(100vw-2rem)] flex-col overflow-hidden rounded-3xl border border-white/15 bg-white shadow-lift sm:w-[390px] xl:h-[min(490px,calc(100vh-14.5rem))]"
           >
             {/* Header */}
             <div className="flex shrink-0 items-center justify-between gap-3 bg-navy px-5 py-4 text-white">

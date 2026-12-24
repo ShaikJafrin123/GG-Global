@@ -286,7 +286,7 @@ export default function InvestmentSolutionsPage() {
                 <MotionBlock>
                   <h2
                     id={`category-${category.id}`}
-                    className="font-display text-2xl font-extrabold tracking-[-0.025em] text-navy md:text-[2rem]"
+                    className="scroll-mt-[136px] font-display text-2xl font-extrabold tracking-[-0.025em] text-navy md:text-[2rem] xl:scroll-mt-[96px]"
                   >
                     {category.heading}
                   </h2>
@@ -327,7 +327,7 @@ export default function InvestmentSolutionsPage() {
       <section
         id="p2p-lending"
         aria-labelledby="p2p-featured-heading"
-        className="border-t border-hairline bg-canvas py-14 md:py-20"
+        className="scroll-mt-[136px] border-t border-hairline bg-canvas py-14 md:py-20 xl:scroll-mt-[96px]"
       >
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
           <MotionBlock>
