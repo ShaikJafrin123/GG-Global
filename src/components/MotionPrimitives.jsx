@@ -22,7 +22,7 @@ export function LineReveal({ children, delay = 0, className = '' }) {
     <span className="gg-line-mask">
       <motion.span
         className={`block ${className}`}
-        initial={{ y: '108%' }}
+        initial={{ y: '125%' }}
         animate={{ y: '0%' }}
         transition={{ duration: 0.85, delay, ease: EASE_EXPO }}
       >

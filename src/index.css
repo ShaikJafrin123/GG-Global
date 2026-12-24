@@ -69,6 +69,8 @@ body {
 .gg-line-mask {
   overflow: hidden;
   display: block;
+  padding-bottom: 0.18em;
+  margin-bottom: -0.18em;
 }
 
 @keyframes gg-marquee {
